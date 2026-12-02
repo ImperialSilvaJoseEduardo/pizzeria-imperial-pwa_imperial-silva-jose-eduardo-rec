@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "nombre": "margarita",
+    "categoria": "pizzas",
+    "precio": 150,
+    "stock": 10,
+    "imagen": "img/pizzamargarita.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "peperoni",
+    "categoria": "pizzas",
+    "precio": 130,
+    "stock": 10,
+    "imagen": "img/pizzapeperoni.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "imperial suprema",
+    "categoria": "pizzas",
+    "precio": 200,
+    "stock": 10,
+    "imagen": "img/pizzaimperialsuprema.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "hawaiana",
+    "categoria": "pizzas",
+    "precio": 120,
+    "stock": 5,
+    "imagen": "img/pizzahawaiana.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "cuatro quesos",
+    "categoria": "pizzas",
+    "precio": 170,
+    "stock": 15,
+    "imagen": "img/pizzacuatroquesos.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "alitas",
+    "categoria": "entradas",
+    "precio": 110,
+    "stock": 15,
+    "imagen": "img/alitas.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "calzone",
+    "categoria": "entradas",
+    "precio": 90,
+    "stock": 25,
+    "imagen": "img/calzone.jpg"
+  },
+  {
+    "id": 8,
+    "nombre": "ensalada cesar",
+    "categoria": "entradas",
+    "precio": 100,
+    "stock": 20,
+    "imagen": "img/ensaladacesar.jpg"
+  },
+  {
+    "id": 9,
+    "nombre": "pan de ajo",
+    "categoria": "entradas",
+    "precio": 90,
+    "stock": 40,
+    "imagen": "img/pandeajo.jpg"
+  },
+  {
+    "id": 10,
+    "nombre": "palitos de queso",
+    "categoria": "entradas",
+    "precio": 130,
+    "stock": 30,
+    "imagen": "img/palitosdequeso.jpg"
+  },
+  {
+    "id": 11,
+    "nombre": "pizza de nutella",
+    "categoria": "postres y bebidas",
+    "precio": 220,
+    "stock": 17,
+    "imagen": "img/pizzadenutella.jpg"
+  },
+  {
+    "id": 12,
+    "nombre": "soda italiana",
+    "categoria": "postres y bebidas",
+    "precio": 36,
+    "stock": 25,
+    "imagen": "img/sodaitaliana.jpg"
+  },
+  {
+    "id": 13,
+    "nombre": "refresco 2 lt",
+    "categoria": "postres y bebidas",
+    "precio": 55,
+    "stock": 25,
+    "imagen": "img/refresco2lt.jpg"
+  },
+  {
+    "id": 14,
+    "nombre": "limonada",
+    "categoria": "postres y bebidas",
+    "precio": 65,
+    "stock": 35,
+    "imagen": "img/limonada.jpg"
+  },
+  {
+    "id": 15,
+    "nombre": "tiramisu",
+    "categoria": "postres y bebidas",
+    "precio": 115,
+    "stock": 15,
+    "imagen": "img/tiramisu.jpg"
+  }
+]
