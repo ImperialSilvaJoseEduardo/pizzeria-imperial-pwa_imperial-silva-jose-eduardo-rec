@@ -236,3 +236,22 @@ button:hover {
         justify-self: start;
     }
 }
+
+/* Botones de categoría (csr.js los crea encima del catálogo) */
+.filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    margin-bottom: .75rem;
+}
+
+.filtros button {
+    background: white;
+    color: #991b1b;
+    border: 1px solid #991b1b;
+}
+
+.filtros button[aria-pressed="true"] {
+    background: #991b1b;
+    color: white;
+}

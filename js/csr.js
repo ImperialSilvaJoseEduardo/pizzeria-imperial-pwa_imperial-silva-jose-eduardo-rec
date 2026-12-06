@@ -14,11 +14,13 @@ fetch("catalogo.json")
     contenedorCatalogo.innerHTML = "";
     contenedorCatalogo.removeAttribute("aria-busy");
     contenedorCatalogo.removeAttribute("aria-label");
+    crearFiltros(productos);
 
     productos.forEach((producto) => {
       // creamos un <div class="producto"> por cada producto, desde JavaScript puro
       const tarjeta = document.createElement("div");
       tarjeta.className = "producto";
+      tarjeta.dataset.categoria = producto.categoria;
 
       // usamos el propio objeto "producto" para llenar el texto (sin plantillas de servidor)
       tarjeta.innerHTML = `
@@ -44,3 +46,36 @@ fetch("catalogo.json")
     contenedorCatalogo.removeAttribute("aria-label");
     console.error("Error al cargar catálogo:", error);
   });
+
+  // Crea los botones de categoría encima del catálogo y oculta las tarjetas que no coinciden
+function crearFiltros(productos) {
+  // Lista de categorías sin repetir, en el orden en que aparecen en catalogo.json
+  const categorias = [...new Set(productos.map((p) => p.categoria))];
+
+  const barra = document.createElement("div");
+  barra.className = "filtros";
+  barra.setAttribute("role", "group");
+  barra.setAttribute("aria-label", "Filtrar por categoría");
+
+  ["Todos", ...categorias].forEach((categoria) => {
+    const boton = document.createElement("button");
+    boton.type = "button";
+    boton.textContent = categoria;
+    boton.setAttribute("aria-pressed", categoria === "Todos" ? "true" : "false");
+
+    boton.addEventListener("click", () => {
+      // marcamos el botón activo
+      barra.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", "false"));
+      boton.setAttribute("aria-pressed", "true");
+      // mostramos u ocultamos cada tarjeta según su data-categoria
+      contenedorCatalogo.querySelectorAll(".producto").forEach((tarjeta) => {
+        tarjeta.hidden = categoria !== "Todos" && tarjeta.dataset.categoria !== categoria;
+      });
+    });
+
+    barra.appendChild(boton);
+  });
+
+   // la barra va justo antes del contenedor del catálogo
+  contenedorCatalogo.before(barra);
+}
